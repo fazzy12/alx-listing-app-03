@@ -7,7 +7,7 @@ const nextConfig: NextConfig = {
     domains: ['example.com'],
   },
   turbo: {
-    root: '/home/fazzy/alx-listing-app-00',
+    root: '/home/fazzy/alx-listing-app-03',
   },
 };
 
